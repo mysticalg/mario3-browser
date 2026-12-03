@@ -421,3 +421,5 @@ pause/reset and keyboard/gamepad/real-touch input. Reviewed parent-flight,
 attached/shaken-off and phone prompt screenshots plus skill-client gameplay.
 Full campaign RNG/timing, whistle/secret routes, later worlds, original map and
 remaining mechanics still require reconstruction.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
