@@ -93,3 +93,5 @@ velocity, phase/timer and relevant animation/grip count. They verify these
 isolated routines, not the entire campaign's RNG or timing. Star/water release
 branches are retained/tested in the module; full star/swimming gameplay is not
 yet implemented.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
