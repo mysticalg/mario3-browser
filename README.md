@@ -423,3 +423,5 @@ Full campaign RNG/timing, whistle/secret routes, later worlds, original map and
 remaining mechanics still require reconstruction.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
